@@ -1,0 +1,18 @@
+build/
+results/
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# Sprint artifacts (keep source/docs, ignore generated outputs)
+sprints/**/results/
+sprints/**/results/*.csv
+sprints/**/results/*.json
+sprints/**/results/*.log
+
+# Temporary files
+/tmp/
+*.tmp
+*.swp
